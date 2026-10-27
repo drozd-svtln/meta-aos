@@ -17,8 +17,6 @@ SRC_URI = "git://github.com/containers/podman-compose.git;branch=main;protocol=h
 
 SRCREV = "0f6537e9cfa38f6035ac57c1716b6d55dbaf3ca4"
 
-S = "${WORKDIR}/git"
-
 DEPENDS += "python3-pyyaml-native"
 
 RDEPENDS:${PN} += "\
